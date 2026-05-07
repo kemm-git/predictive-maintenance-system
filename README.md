@@ -3,6 +3,15 @@ An end-to-end predictive maintenance system designed to reduce unplanned equipme
 
 The system monitors pump sensor data in real time, predicts failure risk, and triggers actionable alerts before breakdown occurs.
 
+## Real-world impact
+
+In oil & gas operations, a single unplanned pump failure can cost $50,000–$500,000.
+
+This system is designed to:
+- Detect failure conditions early
+- Reduce downtime
+- Enable condition-based maintenance
+
 Built as a full system — not just a model.
 
 **Dataset:** AI4I 2020 (UCI)  https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
@@ -183,3 +192,13 @@ Chibuikem Onodingene
 Mechanical Engineer · Machine Learning Engineer
 linkedIn-- www.linkedin.com/in/chibuikem-onodingene-9a34172b9
 Nigeria
+
+
+## What I’m looking for
+
+I’m interested in opportunities in:
+- Machine Learning Engineering
+- Predictive Maintenance / Reliability Engineering
+- Industrial AI applications
+
+Open to internships, graduate roles, and collaborations.
